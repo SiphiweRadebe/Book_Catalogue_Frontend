@@ -136,7 +136,6 @@ body {
   backdrop-filter: blur(20px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.2);
   padding: 1rem 0;
-  sticky: top;
   z-index: 100;
 }
 
@@ -452,4 +451,4 @@ body {
   gap: 1.5rem;
 }
 
-@media (max-width: 768px)
+@media (max-width: 768px){}

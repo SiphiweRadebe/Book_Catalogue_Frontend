@@ -54,7 +54,7 @@ const BookList = ({ books, setBooks }) => {
 
   useEffect(() => {
     fetchBooks();
-  }, []);
+  },);
 
   // Filter books
   const filteredBooks = localBooks.filter(book => {

@@ -33,7 +33,7 @@ const App = () => {
         <div className="header-content">
           <h1 className="app-title">
             <span className="title-icon">📚</span>
-            BookCatalog
+            Book Catalogue 
             <span className="title-sparkle">✨</span>
           </h1>
           <p className="app-subtitle">Your Digital Library, Reimagined</p>
@@ -78,7 +78,7 @@ const App = () => {
 
       {/* Footer */}
       <footer className="app-footer">
-        <p>Made with ❤️ for book lovers</p>
+        <p>Made with ❤️ for book lovers by Siphiwe Radebe</p>
       </footer>
     </div>
   );
